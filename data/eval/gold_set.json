@@ -1,0 +1,27 @@
+[
+  {
+    "query": "How does Reciprocal Rank Fusion combine dense and sparse rankings?",
+    "expected_keywords": ["Reciprocal Rank Fusion"],
+    "expected_sources": ["rag_overview.md"]
+  },
+  {
+    "query": "How does FAISS perform vector similarity search?",
+    "expected_keywords": ["FAISS"],
+    "expected_sources": ["rag_overview.md"]
+  },
+  {
+    "query": "Why pair dense embeddings with BM25 keyword search?",
+    "expected_keywords": ["BM25"],
+    "expected_sources": ["rag_overview.md"]
+  },
+  {
+    "query": "Explain semantic chunking with sentence windows",
+    "expected_keywords": ["chunk"],
+    "expected_sources": ["rag_overview.md"]
+  },
+  {
+    "query": "Nonexistent tenant filter check",
+    "filter": {"tenant": "nonexistent_tenant_xyz"},
+    "expect_empty": true
+  }
+]
